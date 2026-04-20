@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<!--
+ - SPDX-FileCopyrightText: 2026 Nextcloud contributors
+ - SPDX-License-Identifier: AGPL-3.0-or-later
+-->
+<info xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="https://apps.nextcloud.com/schema/apps/info.xsd">
+	<id>beta_warning</id>
+	<name>Beta warning</name>
+	<summary>Show a beta-release warning banner on the Files page</summary>
+	<description><![CDATA[Displays a dismissible banner on the Files page warning users that this deployment is a beta release and that stored data may be wiped at any time.]]></description>
+	<version>1.0.0</version>
+	<licence>agpl</licence>
+	<author>alsulami1</author>
+	<namespace>BetaWarning</namespace>
+
+	<category>tools</category>
+
+	<bugs>https://github.com/alsulami1/server/issues</bugs>
+
+	<dependencies>
+		<nextcloud min-version="31" max-version="31"/>
+	</dependencies>
+</info>
