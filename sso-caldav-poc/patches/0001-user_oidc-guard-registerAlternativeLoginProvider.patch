@@ -1,0 +1,14 @@
+diff --git a/lib/AppInfo/Application.php b/lib/AppInfo/Application.php
+index 192220c..2d8899a 100644
+--- a/lib/AppInfo/Application.php
++++ b/lib/AppInfo/Application.php
+@@ -73,7 +73,8 @@ class Application extends App implements IBootstrap {
+ 			$context->registerEventListener(\OCP\Authentication\Events\TokenInvalidatedEvent::class, TokenInvalidatedListener::class);
+ 		}
+ 
+-		if (version_compare($config->getSystemValueString('version', '0.0.0'), '34.0.0', '>=')) {
++		if (version_compare($config->getSystemValueString('version', '0.0.0'), '34.0.0', '>=')
++			&& method_exists($context, 'registerAlternativeLoginProvider')) {
+ 			/**
+ 			 * @psalm-suppress UndefinedInterfaceMethod
+ 			 * @psalm-suppress MissingDependency
